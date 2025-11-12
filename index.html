@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Welcome to Estonia</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;600;700&family=Roboto+Mono:wght@400;600;700&family=Roboto+Serif:opsz,wght@8..144,400;8..144,600;8..144,700&display=swap" rel="stylesheet">
+    <style>
+      html, body { min-height: 100%; }
+      body { background: #ffcc00; color: #0072ce; }
+      :root{ --est-blue:#0072ce; --est-black:#000000; --est-white:#ffffff; }
+      h1{ font-family:'Roboto',sans-serif; }
+      h2,h3,h4,h5,h6{ font-family:'Roboto Mono',monospace; }
+      p{ font-family:'Roboto Serif',serif; }
+      /* Hide unused template sections on home */
+      section.features-tiles,
+      section.features-tabs,
+      section.news,
+      .news.section,
+      .section.news,
+      section.pricing,
+      section.cta { display: none !important; }
+      /* Hide any hamburger or dot indicators */
+      .header-nav-toggle, .hamburger, .hamburger-inner, .dots, .dot { display: none !important; }
+      /* Remove list bullets/markers */
+      ul, ol { list-style: none !important; margin-left: 0 !important; padding-left: 0 !important; }
+      li::marker { content: '' !important; }
+      .button-group.column { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+      .about-estonia { text-align: center; }
+      .about-estonia h2 { font-size: 2rem; }
+      .about-estonia p { font-size: 1.125rem; }
+      .about-estonia .button-group.column { align-items: center; }
+      .button { display: inline-block; padding: 12px 16px; border-radius: 6px; text-decoration: none; line-height: 1.2; }
+      .button-primary { background: #0072ce; color: #ffffff !important; border: 0; }
+      .button-primary:hover { filter: brightness(0.9); }
+      /* Horizontal photo scroller */
+      .scroller{ display:flex; gap:12px; overflow-x:auto; padding:8px 0 }
+      .scroller img{ width:220px; height:140px; object-fit:cover; border-radius:8px; flex:0 0 auto }
+    </style>
+</head>
+<body class="has-animations">
+    <div class="body-wrap">
+		<header class="site-header invert-color">
+			<div class="container">
+				<div class="site-header-inner">
+					<div class="brand">
+						<h1 class="m-0">
+							<a href="index.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:inherit;white-space:nowrap">
+								<img src="images/coat-of-arms.png" alt="Estonia coat of arms" width="32" height="32">
+								<span style="font-size:1.125rem;font-weight:700;">Welcome to Estonia</span>
+							</a>
+						</h1>
+					</div>
+				</div>
+			</div>
+		</header>
+
+        <main class="site-content">
+
+			<section class="hero section has-bg-color invert-color">
+				<div class="container">
+					<div class="hero-inner section-inner">
+                        <div class="split-wrap">
+                            <div class="split-item">
+                                <div class="hero-content split-item-content center-content-mobile reveal-from-top">
+                                    <p class="mt-0 mb-32">
+                                        Explore Estonia’s rich history, living traditions, and national cuisine. Discover Tallinn’s medieval old town, song festivals, and classic dishes like kiluvõileib and verivorst.
+                                    </p>
+                                </div>
+                                <div class="hero-figure split-item-image split-item-image-fill reveal-from-bottom">
+                                    <iframe width="560" height="315" style="max-width:100%" src="https://www.youtube-nocookie.com/embed/vGpdbgf26t8" title="Estonian National Anthem" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                    <div class="scroller" aria-label="Estonian places">
+                                      <img src="images/Panorama.jpg" alt="Tallinn panorama">
+                                      <img src="images/estonian1.jpg" alt="Estonia scene 1">
+                                      <img src="images/estonian2.jpg" alt="Estonia scene 2">
+                                      <img src="images/laulupidu.jpg" alt="Laulupidu">
+                                      <img src="images/folk.jpg" alt="Folk costume">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+					</div>
+				</div>
+            </section>
+
+            <section class="about-estonia section">
+                <div class="container">
+                    <div class="section-inner">
+                        <h2 class="mt-0 mb-16">About Estonia</h2>
+                        <p class="mb-16">Estonia is a Northern European country on the Baltic Sea known for its medieval old towns, thousands of islands, and world‑leading digital society. The capital is Tallinn and the official language is Estonian.</p>
+                        <img src="images/Panorama.jpg" alt="Tallinn panorama" style="max-width:560px;width:100%;height:auto;border-radius:8px;margin:12px 0;">
+                        <ul class="mb-24">
+                            <li><strong>Capital:</strong> Tallinn</li>
+                            <li><strong>Population:</strong> ~1.3 million</li>
+                            <li><strong>Independence restored:</strong> 1991 (Singing Revolution)</li>
+                            <li><strong>Currency:</strong> Euro (€)</li>
+                            <li><strong>Time zone:</strong> EET (UTC+2), EEST (UTC+3 in summer)</li>
+                            <li><strong>Memberships:</strong> EU, NATO, Schengen</li>
+                            <li><strong>Strengths:</strong> e‑Government, startups, nature, song festivals</li>
+                        </ul>
+                        <div class="button-group column">
+                            <a class="button button-primary" href="store.html">Visit the Store</a>
+                            <a class="button button-primary" href="history.html">Explore Estonian History</a>
+                            <a class="button button-primary" href="traditions.html">Explore Estonian Traditions</a>
+                            <a class="button button-primary" href="food.html">Explore Estonian Food</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+		<footer class="site-footer center-content-mobile invert-color">
+			<div class="container">
+				<div class="site-footer-inner">
+					<div class="footer-top space-between text-xxs">
+						<div class="brand">
+							<a href="index.html">
+								<img src="images/coat-of-arms.png" alt="Estonia coat of arms" width="32" height="32">
+							</a>
+						</div>
+						<div class="footer-social">
+							<ul class="list-reset">
+								<li>
+									<a href="https://facebook.com/henrik.timmermann" target="_blank" rel="noopener">
+										<svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+											<title>Facebook</title>
+											<path d="M6.023 16L6 9H3V6h3V4c0-2.7 1.672-4 4.08-4 1.153 0 2.144.086 2.433.124v2.821h-1.67c-1.31 0-1.563.623-1.563 1.536V6H13l-1 3H9.28v7H6.023z"/>
+										</svg>
+									</a>
+								</li>
+								<li>
+									<a href="https://instagram.com/henriktimmu" target="_blank" rel="noopener">
+										<svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+											<title>Instagram</title>
+											<g>
+												<circle cx="12.145" cy="3.892" r="1"/>
+												<path d="M8 12c-2.206 0-4-1.794-4-4s1.794-4 4-4 4 1.794 4 4-1.794 4-4 4zm0-6c-1.103 0-2 .897-2 2s.897 2 2 2 2-.897 2-2-.897-2-2-2z"/>
+												<path d="M12 16H4c-2.056 0-4-1.944-4-4V4c0-2.056 1.944-4 4-4h8c2.056 0 4 1.944 4 4v8c0 2.056-1.944 4-4 4zM4 2c-.935 0-2 1.065-2 2v8c0 .953 1.047 2 2 2h8c.935 0 2-1.065 2-2V4c0-.935-1.065-2-2-2H4z"/>
+											</g>
+										</svg>
+									</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+					<div class="footer-bottom space-between text-xxs invert-order-desktop">
+						<nav class="footer-nav">
+							<ul class="list-reset">
+								<li>
+									<a class="button button-primary button-sm" href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" rel="noopener">Contact</a>
+								</li>
+								<li>
+									<a class="button button-primary button-sm" href="https://www.youtube.com/watch?v=iLBBRuVDOo4" target="_blank" rel="noopener">About us</a>
+								</li>
+								<li>
+									<a class="button button-primary button-sm" href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" rel="noopener">FAQ's</a>
+								</li>
+								<li>
+									<a class="button button-primary button-sm" href="https://www.youtube.com/watch?v=iLBBRuVDOo4" target="_blank" rel="noopener">Support</a>
+								</li>
+							</ul>
+						</nav>
+						<div class="footer-copyright">I know where you are</div>
+					</div>
+				</div>
+			</div>
+		</footer>
+    </div>
+
+    <script src="js/main.min.js"></script>
+</body>
+</html>

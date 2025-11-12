@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Estonian Food</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;600;700&family=Roboto+Mono:wght@400;600;700&family=Roboto+Serif:opsz,wght@8..144,400;8..144,600;8..144,700&display=swap" rel="stylesheet">
+  <style>
+    html, body { min-height: 100%; }
+    body { background: #000000; color: #0072ce; }
+    :root{ --est-blue:#0072ce; --est-black:#000; --est-white:#fff; }
+    h1{ font-family:'Roboto',sans-serif; }
+    h2,h3,h4,h5,h6{ font-family:'Roboto Mono',monospace; }
+    p{ font-family:'Roboto Serif',serif; }
+    .container{ max-width: 960px; margin: 0 auto; padding: 24px; }
+    .brand img{ vertical-align: middle; }
+    .site-header,.site-footer{ padding: 16px 0; }
+    .nav{ margin-top: 8px; }
+    .button-group{ display:flex; gap:8px; flex-wrap:wrap }
+    .gallery{ display:grid; grid-template-columns: repeat(auto-fit, minmax(220px,1fr)); gap:12px; margin:16px 0 }
+    .gallery figure{ margin:0 }
+    .gallery img{ width:100%; height:auto; border-radius:8px }
+    .gallery figcaption{ font-size:.9rem; margin-top:6px }
+  </style>
+<style>.button{display:inline-block;padding:8px 12px;border-radius:6px;text-decoration:none;line-height:1.2}.button-primary{background:#0072ce;color:#fff!important;border:0}.button-primary:hover{filter:brightness(0.9)}.button-sm{font-size:.9rem}</style></head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="brand">
+        <a href="index.html">
+          <img src="images/coat-of-arms.png" alt="Estonia coat of arms" width="32" height="32">
+        </a>
+      </div>
+      <nav class="nav button-group">
+        <a class="button button-primary button-sm" href="index.html">Home</a>
+        <a class="button button-primary button-sm" href="food.html">Food</a>
+        <a class="button button-primary button-sm" href="traditions.html">Traditions</a>
+        <a class="button button-primary button-sm" href="history.html">History</a>
+        <a class="button button-primary button-sm" href="store.html">Store</a>
+      </nav>
+    </div>
+  </header>
+  <main class="site-content">
+    <div class="container">
+      <h1>Estonian Food</h1>
+      <p>Estonian cuisine features hearty dishes rooted in seasonal and local ingredients. Classics include kiluvõileib (sprat sandwich), verivorst (blood sausage), mulgipuder (barley and potato porridge), and mulgikapsad (sauerkraut with barley and pork). Dairy, rye bread, mushrooms, and berries are staples, with modern twists emerging in contemporary restaurants.</p>
+      <div class="gallery">
+        <figure>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/4d/Kiluv%C3%B5ileib.IMG_4378.JPG" alt="Kiluvõileib (sprat sandwich)">
+          <figcaption>Kiluvõileib (sprat sandwich)</figcaption>
+        </figure>
+        <figure>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/8/8c/Verivorstid.jpg" alt="Verivorst (blood sausage)">
+          <figcaption>Verivorst (blood sausage)</figcaption>
+        </figure>
+        <figure>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/8/89/Mulgipuder.jpg" alt="Mulgipuder (barley and potato porridge)">
+          <figcaption>Mulgipuder (barley and potato porridge)</figcaption>
+        </figure>
+        <figure>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/d/dc/Mulgikapsad_with_potatoes.jpg" alt="Mulgikapsad with potatoes">
+          <figcaption>Mulgikapsad with potatoes</figcaption>
+        </figure>
+      </div>
+      <div class="button-group" style="margin-top:12px">
+        <a class="button button-primary" href="index.html">Back to Home</a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container"><div class="footer-copy">I know where you are</div>
+      <a href="index.html">
+        <img src="images/coat-of-arms.png" alt="Estonia coat of arms" width="32" height="32">
+      </a>
+    </div>
+  </footer>
+</body>
+</html>
